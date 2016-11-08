@@ -6,7 +6,7 @@ Windows
 **Enviroment**<br>
 install msys2 http://msys2.github.io <br>
 in mingw64 console install next packages:<br>
-`pacman -S base-devel git mingw-w64-x86_64-toolchain mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-openssl mingw-w64-x86_64-qt5 ninja`<br>
+`pacman -S base-devel git mingw-w64-x86_64-toolchain mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-openssl mingw-w64-x86_64-qt5 mingw-w64-x86_64-ninja`<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
