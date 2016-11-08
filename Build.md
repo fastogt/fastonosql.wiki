@@ -20,7 +20,7 @@ Linux
 -------------
 **Enviroment** <br>
 Debian based systems: <br>
-`apt-get install build-essential mesa-common-dev libgl1-mesa-dev cmake libssl-dev qtbase5-dev qttools5-dev ninja`<br>
+`apt-get install build-essential mesa-common-dev libgl1-mesa-dev cmake libssl-dev qtbase5-dev qttools5-dev ninja-build`<br>
 Red Hat based systems: <br>
 `yum groupinstall "C Development Tools and Libraries" mesa-libGL-devel cmake qt5-qtbase-devel`<br>
 
