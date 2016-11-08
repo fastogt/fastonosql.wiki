@@ -6,7 +6,7 @@ Windows
 **Enviroment**<br>
 install msys2 http://msys2.github.io <br>
 in mingw64 console install next packages:<br>
-`pacman -S base-devel git mingw-w64-x86_64-toolchain mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-openssl mingw-w64-x86_64-qt5`<br>
+`pacman -S base-devel git mingw-w64-x86_64-toolchain mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-openssl mingw-w64-x86_64-qt5 ninja`<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
@@ -14,13 +14,13 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python2 build.py`<br>
+`python2 build.py ..`<br>
 
 Linux
 -------------
 **Enviroment** <br>
 Debian based systems: <br>
-`apt-get install build-essential mesa-common-dev libgl1-mesa-dev cmake libssl-dev qtbase5-dev qttools5-dev`<br>
+`apt-get install build-essential mesa-common-dev libgl1-mesa-dev cmake libssl-dev qtbase5-dev qttools5-dev ninja`<br>
 Red Hat based systems: <br>
 `yum groupinstall "C Development Tools and Libraries" mesa-libGL-devel cmake qt5-qtbase-devel`<br>
 
@@ -30,7 +30,7 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py`
+`python build.py ..`
 
 FreeBSD
 -------------
@@ -39,6 +39,7 @@ FreeBSD
 `/usr/ports/devel/cmake/ && make install clean`<br>
 `/usr/ports/devel/openssl/ && make install clean`<br>
 `/usr/ports/devel/qt5/ && make install clean`<br>
+`/usr/ports/devel/ninja/ && make install clean`<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
@@ -46,13 +47,13 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py`
+`python build.py ..`
 
 MacOS X
 -------------
 **Enviroment** <br>
 Install MacPorts https://www.macports.org/<br>
-`port install openssl cmake`<br>
+`port install openssl cmake ninja`<br>
 [Build Qt for MacOSX](http://doc.qt.io/qt-5/osx.html)<br>
 
 **External libraries**<br>
@@ -61,7 +62,7 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py`
+`python build.py ..`
 
 Android
 -------------
@@ -83,4 +84,4 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py`
+`python build.py .. android 32 make`
