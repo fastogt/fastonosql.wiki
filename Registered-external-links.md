@@ -8,4 +8,4 @@
 * UnQLite
 * UpscaleDB
 
-Note: we can add support for other NoSql databases (Key/value), please create issue and we will do it! 
+**Note:** we can add support for other NoSql databases (Key/value), please create issue and we will do it! 
