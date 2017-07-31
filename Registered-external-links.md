@@ -7,6 +7,7 @@
 * RocksDB
 * UnQLite
 * UpscaleDB
+* ForestDB
 
 **Issues for databases which didn't have external link on our solution have low priority.**<br>
-**Note:** we can add support for other NoSql databases (key/value), please create issue and we will do it! 
+**Note:** we can add support for other NoSQL databases (key/value), please create issue and we will do it! 
