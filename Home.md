@@ -6,4 +6,5 @@
 * [RocksDB](http://rocksdb.org)
 * [UnQLite](http://unqlite.org)
 * [LMDB](http://symas.com/mdb)
-* [UpscaleDB](https://upscaledb.com/)
+* [UpscaleDB](https://upscaledb.com)
+* [ForestDB](http://forestdb.org)
