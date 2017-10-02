@@ -10,7 +10,7 @@ in mingw64 console install next packages:<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`/usr/bin/python2 build_external.py`
+`/usr/bin/python build_env.py`
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
@@ -26,7 +26,7 @@ Red Hat based systems: <br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_external.py`<br>
+`python build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
@@ -43,7 +43,7 @@ FreeBSD
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_external.py`<br>
+`python build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
@@ -58,7 +58,7 @@ Install MacPorts https://www.macports.org/<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_external.py`<br>
+`python build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
@@ -80,7 +80,7 @@ Android
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_external.py`<br>
+`python build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
