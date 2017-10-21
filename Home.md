@@ -22,47 +22,6 @@ All this databases can be divided into 2 groups:
 * [LMDB](http://symas.com/mdb)
 * [ForestDB](http://forestdb.org)
 
-## [Redis](http://redis.io) database:
-Redis server can handle 2 type of connection via unix socket(redis-server and client placed in same machine) and remote socket (redis-server and client placed on different machines, or in same but via tcp stack connection).
-For Redis we using [hiredis](https://github.com/redis/hiredis).
-### Unix socket connection:
-If you want to connect into unix socket you should specify path to it in **Unix socket path** field.
-![](https://fastonosql.com/images/common/windows/redis_unix_socket.png)
-
-### Direct connection:
-For direct remote connection you should specify select remote radio box and specify host and port.
-![](https://fastonosql.com/images/common/windows/redislabs_connection.png)
-
-### SSH connection:
-Database path in example below used remote `localhost` but can be other address, for example when you connected via ssh from remote server into private ip which visible only from it(ssh server).
-In SSH Address field you should specify ssh address of server for example `example.com` or visible ip address, in other fields specified ssh connection method can be: 
-* `Password` also should be entered user name and password
-* `Public/Private key` should be username
-
-![](https://fastonosql.com/images/common/windows/ssh.png)
-
-### TLS/SSL connection:
-If you have secure redis server like azure, you should check SSL checkbox and input host address and secure port.
-
-![](https://fastonosql.com/images/common/windows/azure.png)
-
-When all fields entered you can test your connection via test button.
-
-![](https://fastonosql.com/images/common/windows/test_btn_suc.png)
-
-## [Memcached](http://memcached.org) database:
-Memcached server have 2 type remote connection, with SASL(Secure connection) or without(Direct remote connection).
-
-### Direct connection without SASL:
-For direct remote connection you should specify host and port.
-
-![](https://fastonosql.com/images/common/windows/memc_without_sasl.png)
-
-### Direct connection with SASL:
-For direct remote connection with SASL you should specify host and port like in previous example, but also should be entered user name and password.
-
-![](https://fastonosql.com/images/common/windows/memc_with_sasl.png)
-
 ### For all this databases we support base amount of commands:
 * **SET** - Set the value of a key, example: `SET test value`
 * **GET** - Get the value of a key, example: `GET test`
