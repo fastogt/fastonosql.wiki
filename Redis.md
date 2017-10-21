@@ -1,6 +1,6 @@
 ## [Redis](http://redis.io) database:
 Redis server can handle 2 type of connection via unix socket(redis-server and client placed in same machine) and remote socket (redis-server and client placed on different machines, or in same but via tcp stack connection).
-## Driver library: [hiredis](https://github.com/redis/hiredis).
+## Driver library: [hiredis](https://github.com/redis/hiredis)
 ### Unix socket connection:
 If you want to connect into unix socket you should specify path to it in **Unix socket path** field.
 
