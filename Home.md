@@ -45,5 +45,7 @@ All this databases can be divided into 2 groups:
 `DEL test2` => `1`<br/>
 `FLUSHDB` => `OK`<br/>
 
+![](https://fastonosql.com/images/common/windows/short_example.png)
+
 ## Short database description:
 * [Redis](http://redis.io)
