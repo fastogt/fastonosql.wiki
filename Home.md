@@ -49,3 +49,25 @@ All this databases can be divided into 2 groups:
 
 ## Short database description:
 * [Redis](http://redis.io)
+Redis server can handle 2 type of connection via unix socket(redis-server and client placed in same machine) and remote socket (redis-server and client placed on different machines, or in same but via tcp stack connection).
+For Redis we using [hiredis](https://github.com/redis/hiredis).
+### Unix socket connection:
+If you want to connect into unix socket you should specify path to it in **Unix socket path** field.
+![](https://fastonosql.com/images/common/windows/redis_unix_socket.png)
+
+### Direct connection:
+For direct remote connection you should specify select remote radio box and specify host and port.
+![](https://fastonosql.com/images/common/windows/redislabs_connection.png)
+
+### SSH connection:
+Database path in example below used remote `localhost` but can be other address, for example when you connected via ssh from remote server into private ip which visible only from it(ssh server).
+In SSH Address field you should specify ssh address of server for example `example.com` or visible ip address, in other fields specified ssh connection method can be: 
+* `Password` also should be entered user name and password
+* `Public/Private key` should be username
+![](https://fastonosql.com/images/common/windows/ssh.png)
+
+### TLS/SSL connection:
+![](https://fastonosql.com/images/common/windows/ssh.png)
+
+If you have secure redis server like azure, you should check SSL checkbox and input host address and secure port.
+When all of fields entered you can test your connection via test button.
