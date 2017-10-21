@@ -28,7 +28,7 @@ All this databases can be divided into 2 groups:
 * **DEL** - Delete key, example: `DEL test`
 * **RENAME** - Rename a key `RENAME test test2`
 * **DBKCOUNT** - Return the number of keys in the selected database `DBKCOUNT`
-* **KEYS** - Find all keys matching the given limits `KEYS a z 100`
+* **KEYS** - Find all keys matching the given limits `KEYS a z 100` (for Redis: `KEYS *`)
 * **SCAN** - Incrementally iterate the keys space `SCAN 0`
 * **FLUSHDB** - Remove all keys from the current database `FLUSHDB`
 
