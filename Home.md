@@ -1,6 +1,6 @@
 **FastoNoSQL** it is GUI platform for NoSQL databases. Currently supported next databases:
-* [Redis](http://redis.io)
-* [Memcached](http://memcached.org)
+* [Redis](https://github.com/fastogt/fastonosql/wiki/Redis)
+* [Memcached](https://github.com/fastogt/fastonosql/wiki/Memcached)
 * [SSDB](http://ssdb.io)
 * [LevelDB](http://leveldb.org)
 * [RocksDB](http://rocksdb.org)
@@ -11,8 +11,8 @@
 
 All databases can be divided into 2 groups:
 ### Server side: 
-* [Redis](http://redis.io)
-* [Memcached](http://memcached.org)
+* [Redis](https://github.com/fastogt/fastonosql/wiki/Redis)
+* [Memcached](https://github.com/fastogt/fastonosql/wiki/Memcached)
 * [SSDB](http://ssdb.io)
 * [UpscaleDB](https://upscaledb.com)
 ### Local storage:
