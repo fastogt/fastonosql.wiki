@@ -1,0 +1,12 @@
+## [Memcached](http://memcached.org) database:
+Memcached server have 2 type remote connection, with SASL(Secure connection) or without(Direct remote connection).
+
+### Direct connection without SASL:
+For direct remote connection you should specify host and port.
+
+![](https://fastonosql.com/images/common/windows/memc_without_sasl.png)
+
+### Direct connection with SASL:
+For direct remote connection with SASL you should specify host and port like in previous example, but also should be entered user name and password.
+
+![](https://fastonosql.com/images/common/windows/memc_with_sasl.png)
