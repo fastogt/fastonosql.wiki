@@ -3,10 +3,12 @@ Redis server can handle 2 type of connection via unix socket(redis-server and cl
 For Redis we using [hiredis](https://github.com/redis/hiredis).
 ### Unix socket connection:
 If you want to connect into unix socket you should specify path to it in **Unix socket path** field.
+
 ![](https://fastonosql.com/images/common/windows/redis_unix_socket.png)
 
 ### Direct connection:
 For direct remote connection you should specify select remote radio box and specify host and port.
+
 ![](https://fastonosql.com/images/common/windows/redislabs_connection.png)
 
 ### SSH connection:
