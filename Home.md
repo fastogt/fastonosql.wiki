@@ -42,12 +42,25 @@ In SSH Address field you should specify ssh address of server for example `examp
 ![](https://fastonosql.com/images/common/windows/ssh.png)
 
 ### TLS/SSL connection:
-![](https://fastonosql.com/images/common/windows/ssh.png)
-
 If you have secure redis server like azure, you should check SSL checkbox and input host address and secure port.
+![](https://fastonosql.com/images/common/windows/azure.png)
+
 When all of fields entered you can test your connection via test button.
 
-![](https://fastonosql.com/images/common/windows/short_example.png)
+![](https://fastonosql.com/images/common/windows/test_btn_suc.png)
+
+## [Memcached](http://memcached.org) database:
+Memcached server have 2 type remote connection, with SASL(Secure connection) or without(Direct remote connection).
+
+### Direct connection without SASL:
+For direct remote connection you should specify host and port.
+
+![](https://fastonosql.com/images/common/windows/memc_without_sasl.png)
+
+### Direct connection with SASL:
+For direct remote connection with SASL you should specify host and port like in previous example, but also should be entered user name and password.
+
+![](https://fastonosql.com/images/common/windows/memc_with_sasl.png)
 
 ### For all this databases we support base amount of commands:
 * **SET** - Set the value of a key, example: `SET test value`
