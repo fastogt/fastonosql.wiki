@@ -46,7 +46,7 @@ If you have secure redis server like azure, you should check SSL checkbox and in
 
 ![](https://fastonosql.com/images/common/windows/azure.png)
 
-When all of fields entered you can test your connection via test button.
+When all fields entered you can test your connection via test button.
 
 ![](https://fastonosql.com/images/common/windows/test_btn_suc.png)
 
