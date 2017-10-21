@@ -33,17 +33,17 @@ All this databases can be divided into 2 groups:
 * **FLUSHDB** - Remove all keys from the current database `FLUSHDB`
 
 ### Short example:
-`SET test value` => OK
-`GET test` => value
-`RENAME test test2` => OK
-`GET test2` => value
-`SET test3 value3` => OK
-`GET test3` => value3
-`DBKCOUNT` => 2
-`KEYS a z 100` => test2\ntest3
-`SCAN 0` => test2\ntest3
-`DEL test2` => 1
-`FLUSHDB` => OK
+`SET test value` => `OK`<br/>
+`GET test` => `value`<br/>
+`RENAME test test2` => `OK`<br/>
+`GET test2` => `value`<br/>
+`SET test3 value3` => `OK`<br/>
+`GET test3` => `value3`<br/>
+`DBKCOUNT` => `2`<br/>
+`KEYS a z 100` => `test2\ntest3`<br/>
+`SCAN 0` => `test2\ntest3`<br/>
+`DEL test2` => `1`<br/>
+`FLUSHDB` => `OK`<br/>
 
 ## Short database description:
 * [Redis](http://redis.io)
