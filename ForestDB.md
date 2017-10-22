@@ -1,5 +1,5 @@
 ## [ForestDB](http://forestdb.org) database:
-### Driver library: [leveldb](https://github.com/fastogt/forestdb)
+### Driver library: [forestdb](https://github.com/fastogt/forestdb)
 ForestDB have only local connection. 
 
 ### Local connection:
