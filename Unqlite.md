@@ -1,5 +1,5 @@
 ## [Unqlite](http://unqlite.org) database:
-### Driver library: [libupscaledb](https://github.com/fastogt/unqlite)
+### Driver library: [unqlite](https://github.com/fastogt/unqlite)
 Unqlite have only local connection. 
 
 ### Local connection:
