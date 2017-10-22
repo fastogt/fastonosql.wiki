@@ -1,5 +1,5 @@
 ## [LevelDB](http://leveldb.org) database:
-### Driver library: [leveldb](https://github.com/google/leveldb)
+### Driver library: [leveldb](https://github.com/fastogt/leveldb)
 LevelDB have only local connection. 
 
 ### Local connection:
