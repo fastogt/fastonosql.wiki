@@ -1,5 +1,5 @@
 ## [UpscaleDB](https://upscaledb.com) database:
-### Driver library: [libupscaledb](https://github.com/cruppstahl/upscaledb)
+### Driver library: [upscaledb](https://github.com/fastogt/upscaledb)
 UpscaleDB server now supported only local connection. 
 
 ### Local connection:
