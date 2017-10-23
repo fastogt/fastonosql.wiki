@@ -1,5 +1,5 @@
 ## [SSDB](http://ssdb.io) database:
-### Driver library: [libmemcached](https://github.com/fastogt/libmemcached)
+### Driver library: [ssdb](https://github.com/ideawu/ssdb)
 SSDB server now supported only remote direct connection. 
 
 ### Direct connection:
