@@ -1,5 +1,5 @@
 ## [RocksDB](http://rocksdb.org) database:
-### Driver library: [rocksdb](https://github.com/fastogt/rocksdb)
+### Driver library: [librocksdb](https://github.com/fastogt/rocksdb)
 RocksDB have only local connection. 
 
 ### Local connection:
