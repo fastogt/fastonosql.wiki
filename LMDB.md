@@ -1,5 +1,5 @@
 ## [LMDB](http://symas.com/mdb) database:
-### Driver library: [lmdb](https://github.com/fastogt/lmdb)
+### Driver library: [liblmdb](https://github.com/fastogt/lmdb)
 LMDB have 2 type of local connection: single file or folder. 
 
 ### Local folder connection:
