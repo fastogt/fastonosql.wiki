@@ -1,0 +1,10 @@
+Individual build you can get **only in your profile page** and **only after registration**, also you **must be subscribed on product**. In this build you will get your own application without limitations. Other build you can download also **only after registration** or in **external sites**, it will be common build for unsubscribed users.
+
+## How i can distinguish common and individual builds?
+### Preference page in individual builds is:
+![](https://www.fastonosql.com/images/individual_build.png)
+
+### in common builds:
+![](https://www.fastonosql.com/images/common_build.png)
+
+How you can see differences only in "Profile settings" group box.
