@@ -1,4 +1,4 @@
-Individual build you can get **only in your profile page** and **only after registration**, also you **must be subscribed on product**. In this build you will get your own application without limitations. Other build you can download also **only after registration** or in **external sites**, it will be common build for unsubscribed users.
+Individual build you can get **only in your profile page** and **only after registration**, also you **must be subscribed on product**. In this build you will get your own application without limitations. Other build you can download also **only after registration** or in **external sites**, it will be common build for **unsubscribed users**.
 
 ## How i can distinguish common and individual builds?
 ### Preference page in individual builds is:
