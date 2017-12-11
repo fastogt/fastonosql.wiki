@@ -1,4 +1,4 @@
-## SSH: 
+## SSH (but better to use native ssh connection settings [SSH connection](https://github.com/fastogt/fastonosql/wiki/Redis#ssh-connection)): 
 ### copy package:
 `scp fastoredis-1.12.1-x86_64-a06bc0b.tar.gz alex@sshhost:/tmp`
 ### login to remote server via ssh protocol
