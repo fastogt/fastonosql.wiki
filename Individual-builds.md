@@ -13,5 +13,5 @@ On your profile page press "Build last stable FastoNoSQL version" button, choose
 
 How you can see differences only in "Profile settings" group box.
 ## Which other features available in individual builds?
-### Secure protected application (application will start only after right password was wrote)
+### Secure protected application (application will start only after right password(same like on website) was wrote) 
 ![](https://www.fastonosql.com/images/password.png)
