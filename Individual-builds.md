@@ -13,5 +13,5 @@ On your profile page press "Build last stable FastoNoSQL version" button, choose
 
 How you can see differences only in "Profile settings" group box.
 ## Which other features available in individual builds?
-* Redis streams support
 * Secure protected application (application will start only after right password was wrote)
+![](https://www.fastonosql.com/images/password.png)
