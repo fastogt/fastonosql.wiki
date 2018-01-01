@@ -1,4 +1,4 @@
-Individual build you can get **only in your profile page** and **only after registration**, also you **must be subscribed on product**. In this build you will get your own application **without limitations**. Other builds you can download **only after registration** or in **external sites**, it will be common build for **unsubscribed users**.
+Individual build you can get **only in your profile page** and **only after registration**, also you **must be subscribed on product**. In this build you will get your own application **without limitations**. Other builds you can download on our sites, but it will be trials builds for **unsubscribed users**.
 ## How can i build my own package?
 On your profile page press "Build last stable FastoNoSQL version" button, choose needed operation system and press "Build Package". 
 ### Building individual package on FastoNoSQL build servers:
