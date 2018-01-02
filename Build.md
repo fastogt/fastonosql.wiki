@@ -1,6 +1,11 @@
 Building FastoNoSQL
 ==================
 
+Clone sources:
+-------------
+`git clone https://github.com/fastogt/fastonosql`<br>
+`git submodule update --init --recursive`<br>
+
 Windows
 -------------
 **Enviroment**<br>
@@ -10,11 +15,11 @@ in mingw64 console install next packages:<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`/usr/bin/python build_env.py`
+`/usr/bin/python3 build_env.py`
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python2 build.py ..`<br>
+`python3 build.py ..`<br>
 
 Linux
 -------------
@@ -22,17 +27,15 @@ Linux
 Debian based systems: <br>
 `apt-get install build-essential mesa-common-dev libgl1-mesa-dev cmake libssl-dev qtbase5-dev qttools5-dev ninja-build`<br>
 Red Hat based systems: <br>
-`yum groupinstall "C Development Tools and Libraries" mesa-libGL-devel cmake qt5-qtbase-devel`<br>
+`yum groupinstall "C Development Tools and Libraries" mesa-libGL-devel cmake qt5-qtbase-devel ninja`<br>
 
 **External libraries**<br>
-`pip3 install ninja`
-`git submodule update --init --recursive`
 From build folder execute next:<br>
 `python build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py ..`
+`python3 build.py ..`
 
 FreeBSD
 -------------
@@ -86,4 +89,4 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py .. android 32 make`
+`python3 build.py .. android 32 make`
