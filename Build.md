@@ -25,6 +25,8 @@ Red Hat based systems: <br>
 `yum groupinstall "C Development Tools and Libraries" mesa-libGL-devel cmake qt5-qtbase-devel`<br>
 
 **External libraries**<br>
+`pip3 install ninja`
+`git submodule update --init --recursive`
 From build folder execute next:<br>
 `python build_env.py`<br>
 
