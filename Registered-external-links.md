@@ -8,6 +8,7 @@
 * UnQLite
 * UpscaleDB
 * ForestDB
+* Pika 360
 
 **Issues for databases which didn't have external link on our solution have low priority.**<br>
 **Note:** we can add support for other NoSQL databases (key/value), please create issue and we will do it! 
