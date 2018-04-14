@@ -28,3 +28,6 @@ If you have secure redis server like azure, you should check SSL checkbox and in
 When all fields entered you can test your connection via test button.
 
 ![](https://fastonosql.com/images/common/windows/test_btn_suc.png)
+
+### How to connect to Redis ElastiCache through EC2:
+Follow instructions from this blog post https://userify.com/blog/howto-connect-redis-ec2-ssh-tunnel-elasticache/
