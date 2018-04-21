@@ -4,7 +4,14 @@ Building FastoNoSQL
 Clone sources:
 -------------
 `git clone https://github.com/fastogt/fastonosql`<br>
+`cd fastonosql`<br>
 `git submodule update --init --recursive`<br>
+
+Install FastoGT python scripts:
+-------------
+`git clone https://github.com/fastogt/pyfastogt`<br>
+`cd pyfastogt`<br>
+`python3 setup.py install`<br>
 
 Windows
 -------------
@@ -15,11 +22,11 @@ in mingw64 console install next packages:<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`/usr/bin/python3 build_env.py`
+`python3 build_env.py`
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`/usr/bin/python3 build.py ..`<br>
+`python3 build.py ..`<br>
 
 Linux
 -------------
@@ -31,7 +38,7 @@ Red Hat based systems: <br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_env.py`<br>
+`python3 build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
@@ -52,7 +59,7 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py ..`
+`python3 build.py ..`
 
 MacOS X
 -------------
@@ -63,11 +70,11 @@ Install MacPorts https://www.macports.org/<br>
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_env.py`<br>
+`python3 build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python build.py ..`
+`python3 build.py ..`
 
 Android
 -------------
@@ -85,7 +92,7 @@ Android
 
 **External libraries**<br>
 From build folder execute next:<br>
-`python build_env.py`<br>
+`python3 build_env.py`<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
