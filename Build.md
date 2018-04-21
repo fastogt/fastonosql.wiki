@@ -19,7 +19,7 @@ From build folder execute next:<br>
 
 **FastoNoSQL**<br>
 From build folder execute next:<br>
-`python3 build.py ..`<br>
+`/usr/bin/python3 build.py ..`<br>
 
 Linux
 -------------
