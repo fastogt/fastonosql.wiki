@@ -7,7 +7,8 @@
 * **KEYS** - Find all keys matching the given limits `KEYS a z 100` (for Redis: `KEYS *`)
 * **SCAN** - Incrementally iterate the keys space `SCAN 0`
 * **FLUSHDB** - Remove all keys from the current database `FLUSHDB`
-* **INFO** - Server information `INFO <section or noting>`
+* **INFO** - Server information `INFO <section or nothing>`
+* **HELP** - Server information `HELP <command or nothing>`
 
 ### Short example:
 `SET test value` => `OK`<br/>
