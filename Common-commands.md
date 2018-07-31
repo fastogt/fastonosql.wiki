@@ -9,6 +9,7 @@
 * **FLUSHDB** - Remove all keys from the current database `FLUSHDB`
 * **INFO** - Server information `INFO <section or nothing>`
 * **HELP** - Server information `HELP <command or nothing>`
+* **JSONDUMP** - Save database into json file `JSONDUMP PATH absolute_path [MATCH pattern] [COUNT count]`
 
 ### Short example:
 `SET test value` => `OK`<br/>
