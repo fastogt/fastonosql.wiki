@@ -30,6 +30,8 @@ For Amazon ElastiCache connection, setup SSH credentials to your EC2 server, and
 
 ![](https://fastonosql.com/images/common/windows/aws.png)
 
+### Redis Docker:
+
 When all fields entered you can test your connection via test button.
 
 ![](https://fastonosql.com/images/common/windows/test_btn_suc.png)
