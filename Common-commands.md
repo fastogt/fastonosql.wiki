@@ -1,16 +1,18 @@
 ## All supported databases have base amount of commands:
 * **SET** - Set the value of a key, example: `SET test value`
 * **GET** - Get the value of a key, example: `GET test`
+* **GETUNI** - Get the value of a key, works for all key types, example: `GETUNI test`
+* **TYPE** - Get type of key, example: `TYPE test`
 * **DEL** - Delete key, example: `DEL test`
-* **RENAME** - Rename a key `RENAME test test2`
-* **DBKCOUNT** - Return the number of keys in the selected database `DBKCOUNT`
-* **KEYS** - Find all keys matching the given limits `KEYS a z 100` (for Redis: `KEYS *`)
-* **SCAN** - Incrementally iterate the keys space `SCAN 0`
-* **FLUSHDB** - Remove all keys from the current database `FLUSHDB`
-* **INFO** - Server information `INFO <section or nothing>`
-* **HELP** - Server information `HELP <command or nothing>`
-* **JSONDUMP** - Save database into json file `JSONDUMP <cursor> PATH <absolute_path> [MATCH pattern] [COUNT count]`
-* **STOREVALUE** - Store value to file `STOREVALUE <key> PATH <absolute_path>`
+* **RENAME** - Rename a key, example: `RENAME test test2`
+* **DBKCOUNT** - Return the number of keys in the selected database, example: `DBKCOUNT`
+* **KEYS** - Find all keys matching the given limits, example: `KEYS a z 100` (for Redis: `KEYS *`)
+* **SCAN** - Incrementally iterate the keys space, example: `SCAN 0`
+* **FLUSHDB** - Remove all keys from the current database, example: `FLUSHDB`
+* **INFO** - Server information, example: `INFO <section or nothing>`
+* **HELP** - Server information, example: `HELP <command or nothing>`
+* **JSONDUMP** - Save database into json file, example: `JSONDUMP 0 PATH ~/1.json`
+* **STOREVALUE** - Store value to file, example: `STOREVALUE test PATH ~/test`
 
 ### Short example:
 `SET test value` => `OK`<br/>
