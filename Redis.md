@@ -30,6 +30,9 @@ For Amazon ElastiCache connection, setup SSH credentials to your EC2 server, and
 
 ![](https://fastonosql.com/images/common/windows/aws.png)
 
+Other help links:
+https://github.com/fastogt/fastoredis/issues/84
+
 ### Redis Docker:
 `docker run -d -p 7777:7777 redis --port 7777`
 
