@@ -12,7 +12,7 @@
 * **INFO** - Server information, example: `INFO <section or nothing>`
 * **HELP** - Server information, example: `HELP <command or nothing>`
 * **JSONDUMP** - Save database into json file, example: `JSONDUMP 0 PATH ~/1.json`
-* **STOREVALUE** - Store value to file, example: `STOREVALUE test PATH ~/test`
+* **STOREVALUE** - Store value of key into file, example: `STOREVALUE test PATH ~/test`
 
 ### Short example:
 `SET test value` => `OK`<br/>
