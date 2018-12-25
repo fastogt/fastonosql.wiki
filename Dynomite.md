@@ -20,7 +20,7 @@ If you have secure redis server like azure, you should check SSL checkbox and in
 
 ![](https://fastonosql.com/images/common/windows/azure.png)
 
-### Redis ElastiCache through EC2:
+### Dynomite ElastiCache through EC2:
 For Amazon ElastiCache connection, setup SSH credentials to your EC2 server, and remote server should be like in your ElastiCache Dynomite settings. 
 
 ![](https://fastonosql.com/images/common/windows/aws.png)
@@ -29,7 +29,7 @@ Other help links:
 https://github.com/fastogt/fastoredis/issues/84
 
 ### Dynomite Docker:
-`docker run -d -p 7777:7777 redis --port 7777`
+`docker run -d -p 7777:7777 dynamo--port 7777`
 
 ![](https://fastonosql.com/images/common/linux/docker.png)
 
