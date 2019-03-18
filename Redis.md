@@ -20,7 +20,7 @@ In SSH Address field you should specify ssh address of server for example `examp
 
 ![](https://fastonosql.com/images/common/windows/ssh.png)
 
-### TLS/SSL connection:
+### TLS/SSL connection (Azure):
 If you have secure redis server like azure, you should check SSL checkbox and input host address and secure port.
 
 ![](https://fastonosql.com/images/common/windows/azure.png)
