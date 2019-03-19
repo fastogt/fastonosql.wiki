@@ -25,6 +25,10 @@ If you have secure redis server like azure, you should check SSL checkbox and in
 
 ![](https://fastonosql.com/images/common/windows/azure.png)
 
+**Hot string parse for azure cloud:**
+![](https://fastoredis.com/images/redis/hot_settings_parse_for_azure.png)
+
+
 ### Redis ElastiCache through EC2:
 For Amazon ElastiCache connection, setup SSH credentials to your EC2 server, and remote server should be like in your ElastiCache Redis settings. 
 
