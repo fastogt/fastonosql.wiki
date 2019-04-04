@@ -12,7 +12,7 @@
 * **INFO** - Server information, example: `INFO <section or nothing>`
 * **HELP** - Server information, example: `HELP <command or nothing>`
 * **DUMPTOJSON** - Save database into json file, example: `DUMPTOJSON 0 PATH ~/1.json`
-* **DUMPTOCSV** - Save database into json file, example: `DUMPTOCSV 0 PATH ~/1.json`
+* **DUMPTOCSV** - Save database into json file, example: `DUMPTOCSV 0 PATH ~/1.csv`
 * **DUMPTOFILE** - Store value of key into file, example: `DUMPTOFILE test PATH ~/test`
 
 ### Short example:
