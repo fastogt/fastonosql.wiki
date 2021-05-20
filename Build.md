@@ -3,7 +3,7 @@ Building FastoNoSQL
 
 Clone sources:
 -------------
-`git clone https://github.com/fastogt/fastonosql`<br>
+`git clone https://gitlab.com/fastogt/fastonosql`<br>
 `cd fastonosql`<br>
 `git submodule update --init --recursive`<br>
 
